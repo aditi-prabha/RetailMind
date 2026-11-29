@@ -319,6 +319,38 @@ Historical Sales
 
 RetailMind can now use historical sales patterns to forecast future product demand, providing demand signals that can support inventory planning and help reduce stockout and overstock risks.
 
+## Day 10 - Multi-Horizon Demand Forecasting with Attention
+
+### Objective
+
+Extend the Day 9 demand forecasting model to predict multiple future time steps using a Seq2Seq LSTM with an attention mechanism.
+
+### Implementation
+
+- Reused the Store Item Demand sales data from Day 9.
+- Used a 30-day historical sales window to forecast the next 7 days.
+- Built an encoder-decoder Seq2Seq model using LSTM layers.
+- Added an attention mechanism to focus on relevant historical days.
+- Evaluated multi-step forecasts using MAE and RMSE.
+- Compared the Seq2Seq model with the Day 9 single-step LSTM.
+- Visualized actual vs predicted demand.
+- Visualized attention weights across the historical window.
+- Saved the trained multi-horizon forecasting model.
+
+### Workflow
+
+30-Day Sales History  
+→ LSTM Encoder  
+→ Attention Mechanism  
+→ LSTM Decoder  
+→ 7-Day Demand Forecast  
+→ MAE/RMSE Evaluation  
+→ Attention Visualization
+
+### Outcome
+
+RetailMind can now generate multi-horizon demand forecasts for the next 7 days while using attention to show which historical periods contributed most to each forecast.
+
 ## Project Structure
 
 ```text
