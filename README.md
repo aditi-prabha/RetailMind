@@ -258,7 +258,7 @@ The CNN uses convolutional layers to learn visual features from product images, 
 
 A confusion matrix was used to identify which product categories were classified correctly and which categories were commonly confused by the model.
 
-**Final Test Accuracy:** `0.971532500395382`
+**Final Test Accuracy:** `0.971532500395382
 
 ### Outcome
 
@@ -267,6 +267,24 @@ The catalog image classifier becomes the first Computer Vision module in RetailM
 ### Saved Model
 
 `RetailMind/models/fashion_product_cnn.keras`
+
+## Day 8 - Grad-CAM Explainability
+
+Day 8 adds explainability to the RetailMind vision module by applying Grad-CAM to the MobileNetV2 classifier developed on Day 7.
+
+### Key Work
+
+- Reused the saved Day 7 MobileNetV2 model.
+- Generated predictions on Fashion-MNIST test images.
+- Used TensorFlow `GradientTape` to calculate Grad-CAM gradients.
+- Generated and resized Grad-CAM heatmaps.
+- Overlaid heatmaps on original images using Matplotlib.
+- Displayed predicted class and confidence score.
+- Created a reusable explainable prediction function.
+
+### Result
+
+The RetailMind vision module can now classify an image and visually highlight the regions that contributed most to the model's prediction.
 
 ## Project Structure
 
