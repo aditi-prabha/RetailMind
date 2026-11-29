@@ -286,6 +286,39 @@ Day 8 adds explainability to the RetailMind vision module by applying Grad-CAM t
 
 The RetailMind vision module can now classify an image and visually highlight the regions that contributed most to the model's prediction.
 
+## Day 9 - LSTM Demand Forecasting
+
+### Objective
+
+Build an LSTM-based demand forecasting model to predict future product sales and support inventory planning.
+
+### Implementation
+
+- Loaded and prepared historical Store Item Demand sales data.
+- Created a time series for a selected store and product.
+- Used a 30-day look-back window for next-period demand prediction.
+- Held out the most recent sales period for testing.
+- Scaled the sales data before LSTM training.
+- Built and trained an LSTM forecasting model using TensorFlow/Keras.
+- Evaluated forecasting performance using MAE and RMSE.
+- Compared actual and predicted demand visually.
+- Saved the trained LSTM model for future inventory-planning use.
+
+### Workflow
+
+Historical Sales  
+→ Time-Series Preparation  
+→ Scaling  
+→ 30-Day Look-Back Windows  
+→ LSTM Training  
+→ Demand Prediction  
+→ MAE/RMSE Evaluation  
+→ Actual vs Predicted Demand
+
+### Outcome
+
+RetailMind can now use historical sales patterns to forecast future product demand, providing demand signals that can support inventory planning and help reduce stockout and overstock risks.
+
 ## Project Structure
 
 ```text
