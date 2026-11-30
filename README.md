@@ -351,6 +351,18 @@ Extend the Day 9 demand forecasting model to predict multiple future time steps 
 
 RetailMind can now generate multi-horizon demand forecasts for the next 7 days while using attention to show which historical periods contributed most to each forecast.
 
+## Day 11 - VAE-Based Data Augmentation
+
+Used a Variational Autoencoder (VAE) to generate synthetic images for an under-represented Fashion-MNIST category.
+
+- Trained a VAE on the rare category.
+- Generated and inspected synthetic product images.
+- Added synthetic samples to the training data.
+- Retrained the classifier with augmented data.
+- Compared per-class accuracy before and after augmentation.
+
+**Outcome:** Evaluated whether synthetic augmentation improves rare-category representation and classification accuracy.
+
 ## Project Structure
 
 ```text
